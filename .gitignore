@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite databases and WAL files (recreated on first run)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Backup and temp files
+*.bak
+*.tmp
+.DS_Store
+thumbs.db
+
+# Virtual environments
+venv/
+.venv/
+env/

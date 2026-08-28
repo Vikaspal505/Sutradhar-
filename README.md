@@ -200,16 +200,7 @@ Sutradhar stores all operational telemetry and learning states in `sutradhar.db`
 | `municipal_policies` | Pre-seeded governance rules | `policy_id`, `section`, `title`, `content`, `risk_level` |
 | `execution_log` | High-resolution trace log for auditing | `log_id`, `task_id`, `event_type`, `message`, `timestamp` |
 
----
-
-## 📊 Explainer Slide Deck
-
-An interactive, presentation-ready HTML slide deck is included with the project:
-
-- **File:** `sutradhar_explainer.html`
-- **How to view:** Simply double-click `sutradhar_explainer.html` to open it in any web browser (Chrome, Edge, Safari, Firefox). Use the arrow keys (`←` / `→`) or on-screen buttons to navigate through the 11 animated slides.
-
----
+------
 
 ## 📄 License & Attribution
 Crafted as a production-grade multi-agent architecture for autonomous policy governance and procedural learning. Free to modify and adapt.
